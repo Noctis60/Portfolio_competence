@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cartographie — Portfolio BUT Informatique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="top" data-page="cartographie">
+    <main class="section-wrap page">
+      <p class="kicker">03 / Exploration</p>
+      <h1>Cartographie</h1>
+      <p class="lead">
+        Chaque projet est relié aux compétences qu’il mobilise. Les pointillés
+        indiquent une association à confirmer.
+      </p>
+      <div class="map-tools">
+        <input
+          class="search"
+          id="search"
+          type="search"
+          placeholder="Rechercher un nœud..."
+        />
+        <button class="button secondary" id="reset">↺ Réinitialiser</button>
+      </div>
+      <div class="map-layout">
+        <div class="map-scroll">
+          <svg id="map" class="map"></svg>
+        </div>
+        <aside id="panel" class="card panel"></aside>
+      </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/cartographie.js"></script>
+  </body>
+</html>
