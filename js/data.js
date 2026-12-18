@@ -12,9 +12,37 @@ const families = [
     code: "C2",
     description: "Optimiser des applications informatiques",
   },
+  {
+    name: "Administrer",
+    code: "C3",
+    description: "Administrer des systèmes et des réseaux ",
+  },
+  {
+    name: "Gérer",
+    code: "C4",
+    description: "Gérer les données de l’entreprise",
+  },
+  {
+    name: "Conduire",
+    code: "C5",
+    description: " Conduire un projet informatique",
+  },
+  {
+    name: "Collaborer",
+    code: "C6",
+    description: "Collaborer au sein d’une équipe informatique",
+  },
 ];
 
 const skills = [
+  {
+    id: " AC11.01",
+    title: "Implémenter des conceptions simples",
+    family: "Réaliser",
+    explanation:
+      "Transformer une conception simple en programme fonctionnel, en écrivant le code qui répond aux besoins décrits.",
+    color: "#7C6EF6",
+  },
   {
     id: "AC11.02",
     title: "Élaborer des conceptions simples",
@@ -66,6 +94,127 @@ const skills = [
     explanation:
       "Mobiliser une formalisation mathématique adaptée pour construire une solution informatique.",
     color: "#35B8A0",
+  },
+  {
+    id: "AC13.01",
+    title:
+      "Identifier les différents composants (matériels et logiciels) d’un système numérique",
+    family: "Administrer",
+    explanation:
+      "Reconnaître les éléments matériels et logiciels qui composent un système informatique et comprendre le rôle de chacun.",
+    color: "#E2C458",
+  },
+  {
+    id: "AC13.02",
+    title:
+      "Utiliser les fonctionnalités de base d’un système multitâches / multiutilisateurs",
+    family: "Administrer",
+    explanation:
+      "Se servir des fonctions essentielles d’un système d’exploitation où plusieurs programmes et plusieurs utilisateurs coexistent.",
+    color: "#E2C458",
+  },
+  {
+    id: "AC13.03",
+    title:
+      "Mettre en place un système d’exploitation et préparer un environnement de travail prêt pour développer.",
+    family: "Administrer",
+    explanation:
+      "Installer et configurer un système d’exploitation et des outils de développemen",
+    color: "#E2C458",
+  },
+  {
+    id: "C13.04",
+    title: "Configurer un poste de travail dans un réseau d’entreprise",
+    family: "Administrer",
+    explanation:
+      "Paramétrer un poste pour qu’il fonctionne dans un réseau d’entreprise et accède à ses ressources.",
+    color: "#E2C458",
+  },
+  {
+    id: "AC14.01",
+    title:
+      "Mettre à jour et interroger une base de données relationnelle (en requêtes directes ou à travers une application)",
+    family: "Gérer",
+    explanation:
+      "Ajouter, modifier et consulter des données stockées dans une base relationnelle, directement ou depuis une application.",
+    color: "#E8719F",
+  },
+  {
+    id: "AC14.02",
+    title: " Visualiser des données",
+    family: "Gérer",
+    explanation:
+      "Présenter des données sous une forme lisible, comme un tableau ou un graphique, pour en dégager des informations.",
+    color: "#E8719F",
+  },
+  {
+    id: "AC14.03",
+    title:
+      " Concevoir une base de données relationnelle à partir d’un cahier des charges",
+    family: "Gérer",
+    explanation:
+      "Définir la structure d’une base de données relationnelle à partir des besoins exprimés dans un cahier des charges.",
+    color: "#E8719F",
+  },
+  {
+    id: " AC15.01",
+    title: "Appréhender les besoins du client et de l'utilisateur",
+    family: "Conduire",
+    explanation:
+      "Comprendre ce qu’attendent le client et les utilisateurs pour orienter les choix de réalisation.",
+    color: "#9BCB5B",
+  },
+  {
+    id: " AC15.02",
+    title: " Mettre en place les outils de gestion de projet",
+    family: "Conduire",
+    explanation:
+      "Utiliser des outils pour planifier, répartir et suivre le travail d’un projet.",
+    color: "#9BCB5B",
+  },
+  {
+    id: "AC15.03",
+    title:
+      " Identifier les acteurs et les différentes phases d’un cycle de développement",
+    family: "Conduire",
+    explanation:
+      "Repérer les rôles des différents acteurs et les étapes qui structurent le développement d’un logiciel.",
+    color: "#9BCB5B",
+  },
+  {
+    id: "AC16.01",
+    title: "Appréhender l’écosystème numérique",
+    family: "Collaborer",
+    explanation:
+      "Situer son travail dans l’ensemble du monde numérique : entreprises, métiers, technologies et usages.",
+    color: "#CC7FDB",
+  },
+  {
+    id: "AC16.02",
+    title:
+      " Découvrir les aptitudes requises selon les différents secteurs informatiques",
+    family: "Collaborer",
+    explanation:
+      "Connaître les qualités et les savoir-faire attendus dans les différents secteurs de l’informatique.",
+    color: "#CC7FDB",
+  },
+  {
+    id: " AC16.03",
+    title:
+      "Identifier les statuts, les fonctions et les rôles de chaque membre d’une équipe pluridisciplinaire",
+    family: "Collaborer",
+    explanation:
+      "Distinguer les fonctions et les rôles des membres d’une équipe aux profils variés, et comprendre comment ils collaborent.",
+    color: "#CC7FDB",
+  },
+  {
+    id: " AC16.04",
+    title:
+      " Acquérir les compétences interpersonnelles pour travailler en équipe",
+    family: "Collaborer",
+    explanation:
+      "Développer la communication, l’écoute et la coopération nécessaires pour travailler efficacement en groupe.",
+    color: "#CC7FDB",
   },
 ];
 
